@@ -134,13 +134,19 @@ Els usuaris poden crear un compte i accedir-hi mitjançant dos **modals** (fines
 
 Quan es crea un compte, un *trigger* a la base de dades genera automàticament el perfil de l'usuari amb el rol `client` (vegeu apartat 4).
 
-> 📸 **CAPTURA 10:** Modal de registre.
->
-> 📸 **CAPTURA 11:** Modal d'inici de sessió.
->
-> 📸 **CAPTURA 12:** Barra de navegació amb la sessió iniciada (botons *Els meus pressupostos* i *Sortir*).
+> Modal de registre.
+><img width="337" height="374" alt="image" src="https://github.com/user-attachments/assets/8d678b95-b04d-43cd-b92e-4a16600066aa" />
+> Modal d'inici de sessió.
+><img width="340" height="316" alt="image" src="https://github.com/user-attachments/assets/68776d67-ce0f-42f5-ad4a-bacb0520ac43" />
+> Barra de navegació amb la sessió iniciada per clients (botons *Els meus pressupostos* i *Sortir*).
+> <img width="987" height="80" alt="image" src="https://github.com/user-attachments/assets/8740e832-3a1f-460c-b821-e0a712850f09" />
+> Barra de navegació amb la sessió iniciada per administradors (botons *Panell Admin* i *Sortir*).
+> <img width="987" height="80" alt="image" src="https://github.com/user-attachments/assets/2bf1e3a2-9a38-4369-98a7-0ef437c7692f" />
+
+
 
 ### 2.4 Àrea privada: gestió de pressupostos
+
 
 L'àrea privada canvia segons el **rol** de l'usuari, que es llegeix de la taula `perfils`.
 
@@ -153,9 +159,12 @@ L'àrea privada canvia segons el **rol** de l'usuari, que es llegeix de la taula
   - ❌ *Oferta rebutjada*
 - Veu la **resposta de l'equip MFS** (comentari/condicions) quan n'hi ha.
 
-> 📸 **CAPTURA 13:** Àrea client amb el formulari de nova sol·licitud.
->
-> 📸 **CAPTURA 14:** Llista de pressupostos del client amb diferents estats.
+>Àrea client amb el formulari de nova sol·licitud.
+><img width="479" height="518" alt="image" src="https://github.com/user-attachments/assets/8a80a73f-fa24-4408-9805-082de49cc4f2" />
+
+>Llista de pressupostos del client amb diferents estats.
+> <img width="619" height="427" alt="image" src="https://github.com/user-attachments/assets/820bd3ac-2687-42e9-aa0a-5da04fc22739" />
+
 
 #### Rol administrador
 
