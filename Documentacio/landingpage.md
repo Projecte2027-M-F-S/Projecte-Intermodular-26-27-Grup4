@@ -160,9 +160,11 @@ L'àrea privada canvia segons el **rol** de l'usuari, que es llegeix de la taula
 - Veu la **resposta de l'equip MFS** (comentari/condicions) quan n'hi ha.
 
 >Àrea client amb el formulari de nova sol·licitud.
+>
 ><img width="479" height="518" alt="image" src="https://github.com/user-attachments/assets/8a80a73f-fa24-4408-9805-082de49cc4f2" />
 
 >Llista de pressupostos del client amb diferents estats.
+>
 > <img width="619" height="427" alt="image" src="https://github.com/user-attachments/assets/820bd3ac-2687-42e9-aa0a-5da04fc22739" />
 
 
@@ -174,7 +176,10 @@ L'àrea privada canvia segons el **rol** de l'usuari, que es llegeix de la taula
   - **Rebutjar oferta** (afegeix un missatge per defecte si no s'escriu cap comentari).
 - El formulari de nova sol·licitud s'oculta i la llista ocupa tot l'ample.
 
-> 📸 **CAPTURA 15:** Panell d'administració amb la llista de sol·licituds i els controls d'import i resposta.
+> Panell d'administració amb la llista de sol·licituds i els controls d'import i resposta.
+>
+> <img width="941" height="644" alt="image" src="https://github.com/user-attachments/assets/87d5013b-2d95-4ad0-9389-1a954c16e376" />
+
 
 ### 2.5 Seguretat al frontend
 
