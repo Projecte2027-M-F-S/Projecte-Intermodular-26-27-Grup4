@@ -194,7 +194,9 @@ El formulari públic de la secció *Contacte* (nom, empresa, correu, servei d'in
 
 La integració amb **Web3Forms** (API que reenvia el formulari a la safata d'entrada de l'equip) està prevista i s'implementarà en una propera versió.
 
-> 📸 **CAPTURA 16:** Formulari de contacte i missatge d'avís que mostra actualment.
+> Formulari de contacte i missatge d'avís que mostra actualment.
+> <img width="1003" height="459" alt="image" src="https://github.com/user-attachments/assets/26142e35-17b2-4035-bc82-7cbc324a50f1" />
+
 
 ---
 
@@ -251,7 +253,6 @@ La integració amb **Web3Forms** (API que reenvia el formulari a la safata d'ent
 | `responderPresupuesto()` | (Admin) Actualitza estat, import i resposta d'un pressupost. |
 | Formulari de contacte | Mostra un avís informatiu (pendent d'integrar amb Web3Forms). |
 
-> 📸 **CAPTURA 17:** (Opcional) Fragment de codi de `script.js` o estructura del projecte a l'editor.
 
 ---
 
@@ -259,9 +260,12 @@ La integració amb **Web3Forms** (API que reenvia el formulari a la safata d'ent
 
 La base de dades és **PostgreSQL** gestionada per **Supabase**. Es crea executant l'script SQL des de l'**SQL Editor** de Supabase.
 
-> 📸 **CAPTURA 18:** SQL Editor de Supabase amb l'script executat.
->
-> 📸 **CAPTURA 19:** *Table Editor* mostrant les taules `perfils` i `pressupostos`.
+>SQL Editor de Supabase amb l'script executat.
+><img width="1354" height="753" alt="image" src="https://github.com/user-attachments/assets/fd4c4e74-e45c-4281-8e9b-ea9aeff2f193" />
+
+> Table Editor* mostrant les taules `perfils` i `pressupostos`.
+> <img width="444" height="492" alt="image" src="https://github.com/user-attachments/assets/6dedbd5a-9b96-432a-9c3f-1c4586550252" />
+
 
 ### 4.1 Taules
 
