@@ -118,7 +118,7 @@ Secció *hero* (inici).
 - **Accessibilitat:** etiquetes `aria-label`, `aria-expanded`, `aria-hidden` als modals, i respecte de la preferència `prefers-reduced-motion` per reduir animacions.
 
 >Experiencia desde un telefon mobil
-
+>
 ><img width="330" height="527" alt="image" src="https://github.com/user-attachments/assets/b5810972-45be-4885-9434-52a2ac2e1e68" />
 ><img width="330" height="527" alt="image" src="https://github.com/user-attachments/assets/d0fdffcb-8225-429a-ad75-d7e085c32680" />
 
