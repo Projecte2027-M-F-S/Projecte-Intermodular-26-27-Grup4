@@ -39,7 +39,7 @@ La web és una **pàgina estàtica** (sense servidor propi). Tota la lògica s'e
 └──────────────────────┘
 ```
 
-> 📸 **CAPTURA 1:** Diagrama d'arquitectura (opcional) o captura de la web completa carregada al navegador.
+<img width="1890" height="1006" alt="image" src="https://github.com/user-attachments/assets/13157c71-34d1-426d-8417-a0e48ca4f5d6" />
 
 ### 1.2 Tecnologies
 
