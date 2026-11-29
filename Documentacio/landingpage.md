@@ -1,11 +1,9 @@
 # Documentacio de la landing page
 ## Index
-1. Funcionalitat
-2. Codi font
-3.  Base de dades 
+1. Hosting i tecnologies utilitzades
+2. Funcionalitat
+3. Codi font
+4. Base de dades 
 
 
 
-### Funcionalitat
-### Codi font
-### Base de dades 
