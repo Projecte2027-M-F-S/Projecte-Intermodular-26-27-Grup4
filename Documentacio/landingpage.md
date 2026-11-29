@@ -1,7 +1,7 @@
 # Documentació de la landing page — MFS Auditoria de Ciberseguretat
 
 > Projecte Intermodular · ASIX · Perfil de Ciberseguretat
-> Lloc web: *(afegir aquí l'URL de GitHub Pages)*
+> Lloc web: *https://projecte2027-m-f-s.github.io/Projecte-Intermodular-26-27-Grup4/Landingpage/landing_page.html*
 
 ## Index
 
