@@ -85,20 +85,28 @@ La landing és d'una sola pàgina (*single page*) amb navegació per ancoratges.
 | Àrea privada | `#areaPrivada` | Només visible amb sessió iniciada (vegeu 2.4). |
 | Contacte | `#contacte` | Dades de contacte i formulari de consulta. |
 
-> 📸 **CAPTURA 4:** Secció *hero* (inici).
+Secció *hero* (inici).
 ><img width="1346" height="677" alt="image" src="https://github.com/user-attachments/assets/b9ba8bc4-8dba-4050-9234-50a847178f6d" />
 
-> 📸 **CAPTURA 5:** Secció de serveis.
+>Secció de serveis.
 ><img width="1346" height="677" alt="image" src="https://github.com/user-attachments/assets/78f793d8-8d51-45be-af36-fde8350fe4f9" />
 
-> 📸 **CAPTURA 6:** Seccions *Sobre nosaltres* i *Equip*.
+>Seccions *Sobre nosaltres* i *Equip*.
 ><img width="1346" height="677" alt="image" src="https://github.com/user-attachments/assets/1034bed2-8167-4381-b71d-60939c078b47" />
 
-> 📸 **CAPTURA 7:** Secció de tarifes.
+>Secció de tarifes.
 ><img width="1346" height="677" alt="image" src="https://github.com/user-attachments/assets/f3bb3433-a496-4158-9615-3887f3770704" />
 
-> 📸 **CAPTURA 8:** Seccions de notícies i descàrregues.
+>Seccions de notícies i descàrregues.
 > <img width="1144" height="571" alt="image" src="https://github.com/user-attachments/assets/57300db3-95b6-45a5-a07a-86390612bbf3" />
+
+>Àrea privada client.
+><img width="1345" height="616" alt="image" src="https://github.com/user-attachments/assets/7d54bb3c-4205-4f91-8d31-7f6db13727c3" />
+
+>Àrea privada admin.
+><img width="1345" height="607" alt="image" src="https://github.com/user-attachments/assets/bbd10e3b-34e0-483e-8d9e-b65f01b88ee1" />
+
+
 
 
 ### 2.2 Disseny i experiència d'usuari
@@ -109,7 +117,9 @@ La landing és d'una sola pàgina (*single page*) amb navegació per ancoratges.
 - **Animacions d'aparició** (*reveal*) quan els elements entren a la pantalla, implementades amb `IntersectionObserver`.
 - **Accessibilitat:** etiquetes `aria-label`, `aria-expanded`, `aria-hidden` als modals, i respecte de la preferència `prefers-reduced-motion` per reduir animacions.
 
-> 📸 **CAPTURA 9:** Vista de la web en mòbil (menú hamburguesa desplegat).
+><img width="330" height="527" alt="image" src="https://github.com/user-attachments/assets/b5810972-45be-4885-9434-52a2ac2e1e68" />
+><img width="330" height="527" alt="image" src="https://github.com/user-attachments/assets/d0fdffcb-8225-429a-ad75-d7e085c32680" />
+
 
 ### 2.3 Registre i inici de sessió
 
