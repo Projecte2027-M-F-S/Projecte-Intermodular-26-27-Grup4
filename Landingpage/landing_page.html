@@ -25,10 +25,11 @@
         <a href="#tarifes">Tarifes</a>
         <a href="#noticies">Notícies</a>
         <a href="#contacte">Contacte</a>
-      </div>
-      <div class="nav-actions">
-        <button class="btn btn-ghost" data-modal-open="loginModal">Accedir</button>
-        <button class="btn btn-primary" data-modal-open="registerModal">Registrar-se</button>
+
+        <div class="nav-actions">
+          <button class="btn btn-ghost" data-modal-open="loginModal">Accedir</button>
+          <button class="btn btn-primary" data-modal-open="registerModal">Registrar-se</button>
+        </div>
       </div>
     </nav>
   </header>
@@ -118,11 +119,28 @@
       <div class="container">
         <div class="section-head reveal"><span class="eyebrow">EQUIP</span><h2>Les persones darrere de MFS</h2><p>Tres perfils tècnics amb una mateixa prioritat: protegir sistemes i convertir dades tècniques en decisions útils.</p></div>
         <div class="team-grid">
-          <article class="team-card reveal"><div class="avatar">MO</div><h3>Mohamet Oufkir</h3><span class="role">Security Analyst · Co-founder</span><p>Especialitzat en anàlisi de sistemes, detecció de vulnerabilitats i documentació tècnica. Interessat en seguretat ofensiva i administració de xarxes.</p><small>ASIX · Perfil de Ciberseguretat</small></article>
-          <article class="team-card reveal"><div class="avatar">FB</div><h3>Ferran Bernis</h3><span class="role">Network & Infrastructure · Co-founder</span><p>Orientat a xarxes, infraestructura i configuració segura. Interès especial en hardening, monitoratge i disponibilitat dels serveis.</p><small>ASIX · Perfil de Ciberseguretat</small></article>
-          <article class="team-card reveal"><div class="avatar">DS</div><h3>Deivi Santiago Delgadillo</h3><span class="role">Pentesting & Systems · Co-founder</span><p>Centrat en administració de sistemes, proves de seguretat i automatització. Apassionat per Linux, scripting i ciberseguretat aplicada.</p><small>ASIX · Perfil de Ciberseguretat</small></article>
+          <article class="team-card reveal">
+            <img class="avatar" src="mohamed.png" alt="Foto de Mohamet Oufkir" loading="lazy" />
+            <h3>Mohamet Oufkir</h3>
+            <span class="role">Security Analyst · Co-founder</span>
+            <p>Especialitzat en anàlisi de sistemes, detecció de vulnerabilitats i documentació tècnica. Interessat en seguretat ofensiva i administració de xarxes.</p>
+            <small>ASIX · Perfil de Ciberseguretat</small>
+          </article>
+          <article class="team-card reveal">
+            <img class="avatar" src="ferran.jpg" alt="Foto de Ferran Bernis" loading="lazy" />
+            <h3>Ferran Bernis</h3>
+            <span class="role">Network &amp; Infrastructure · Co-founder</span>
+            <p>Orientat a xarxes, infraestructura i configuració segura. Interès especial en hardening, monitoratge i disponibilitat dels serveis.</p>
+            <small>ASIX · Perfil de Ciberseguretat</small>
+          </article>
+          <article class="team-card reveal">
+            <img class="avatar" src="deivi.jpg" alt="Foto de Deivi Santiago Delgadillo" loading="lazy" />
+            <h3>Deivi Santiago Delgadillo</h3>
+            <span class="role">Pentesting &amp; Systems · Co-founder</span>
+            <p>Centrat en administració de sistemes, proves de seguretat i automatització. Apassionat per Linux, scripting i ciberseguretat aplicada.</p>
+            <small>ASIX · Perfil de Ciberseguretat</small>
+          </article>
         </div>
-        <p class="photo-note">* Podeu substituir els avatars per fotografies reals dels membres de l'equip quan les tingueu.</p>
       </div>
     </section>
 
@@ -144,6 +162,45 @@
           <article class="news-card reveal"><span>VULNERABILITATS</span><h3>Per què prioritzar vulnerabilitats és tan important com detectar-les</h3><p>No totes les vulnerabilitats tenen el mateix impacte. Expliquem com combinar criticitat, exposició i context de negoci.</p><a href="#contacte">Llegir article →</a></article>
           <article class="news-card reveal"><span>PHISHING</span><h3>5 senyals d'alerta abans de fer clic en un correu</h3><p>Una guia ràpida per reduir el risc humà davant de campanyes de phishing i robatori de credencials.</p><a href="#contacte">Llegir article →</a></article>
           <article class="news-card reveal"><span>HARDENING</span><h3>La seguretat comença amb una bona configuració</h3><p>Serveis innecessaris, permisos excessius i credencials febles continuen sent vies d'entrada habituals.</p><a href="#contacte">Llegir article →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL PRIVAT PER A CLIENTS I ADMINISTRADORS -->
+    <section class="section alt" id="areaPrivada" style="display: none;">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="roleBadge">ÀREA PRIVADA</span>
+          <h2 id="panelTitle">Gestió de Pressupostos</h2>
+          <p id="panelSubtitle">Sol·licita una proposta a mida o consulta l'estat de les teves peticions.</p>
+        </div>
+
+        <div class="contact-grid" id="privateGrid">
+          <form class="contact-form" id="quoteRequestForm" style="display: none;">
+            <h3 style="margin-bottom: 16px; font-family: Orbitron;">Demanar nou pressupost</h3>
+            <label>Empresa
+              <input type="text" name="company" placeholder="Nom de la teva empresa" required />
+            </label>
+            <label>Servei requerit
+              <select name="service">
+                <option>Auditoria de xarxa</option>
+                <option>Pentesting</option>
+                <option>Hardening de sistemes</option>
+                <option>Anàlisi de vulnerabilitats</option>
+                <option>Resposta a incidents</option>
+                <option>Formació i conscienciació</option>
+              </select>
+            </label>
+            <label>Detalls de la infraestructura / abast
+              <textarea name="description" rows="4" required placeholder="Ex: Tenim 2 servidors web, 15 equips d'oficina i necessitem una auditoria abans de finals de mes..."></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Enviar sol·licitud</button>
+            <p class="form-status" id="quoteStatus"></p>
+          </form>
+
+          <div id="quotesListContainer" style="grid-column: span 2;">
+            <div id="quotesList" style="display: grid; gap: 16px;"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -186,6 +243,7 @@
     <div class="modal-box"><button class="modal-close" data-modal-close aria-label="Tancar">×</button><span class="eyebrow">ÀREA CLIENT</span><h2>Accedeix al teu compte</h2><form class="modal-form demo-form"><label>Correu electrònic<input type="email" required></label><label>Contrasenya<input type="password" required></label><button class="btn btn-primary" type="submit">Accedir</button><p class="mini-status"></p></form></div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
