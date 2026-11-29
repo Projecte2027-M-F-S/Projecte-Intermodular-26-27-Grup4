@@ -119,8 +119,8 @@ Secció *hero* (inici).
 
 >Experiencia desde un telefon mobil
 >
-><img width="330" height="527" alt="image" src="https://github.com/user-attachments/assets/b5810972-45be-4885-9434-52a2ac2e1e68" />
 ><img width="330" height="527" alt="image" src="https://github.com/user-attachments/assets/d0fdffcb-8225-429a-ad75-d7e085c32680" />
+><img width="330" height="527" alt="image" src="https://github.com/user-attachments/assets/b5810972-45be-4885-9434-52a2ac2e1e68" />
 
 
 ### 2.3 Registre i inici de sessió
