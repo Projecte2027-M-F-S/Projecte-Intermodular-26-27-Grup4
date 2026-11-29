@@ -63,9 +63,6 @@ La web és una **pàgina estàtica** (sense servidor propi). Tota la lògica s'e
 3. A *Source* seleccionar la branca (`main`) i la carpeta `/ (root)`.
 4. Desar. En uns minuts la web queda publicada amb HTTPS.
 
-> 📸 **CAPTURA 2:** Pantalla de *Settings → Pages* del repositori amb la web publicada.
->
-> 📸 **CAPTURA 3:** Llista de fitxers del repositori a GitHub.
 
 ---
 
@@ -89,14 +86,20 @@ La landing és d'una sola pàgina (*single page*) amb navegació per ancoratges.
 | Contacte | `#contacte` | Dades de contacte i formulari de consulta. |
 
 > 📸 **CAPTURA 4:** Secció *hero* (inici).
->
+><img width="1346" height="677" alt="image" src="https://github.com/user-attachments/assets/b9ba8bc4-8dba-4050-9234-50a847178f6d" />
+
 > 📸 **CAPTURA 5:** Secció de serveis.
->
+><img width="1346" height="677" alt="image" src="https://github.com/user-attachments/assets/78f793d8-8d51-45be-af36-fde8350fe4f9" />
+
 > 📸 **CAPTURA 6:** Seccions *Sobre nosaltres* i *Equip*.
->
+><img width="1346" height="677" alt="image" src="https://github.com/user-attachments/assets/1034bed2-8167-4381-b71d-60939c078b47" />
+
 > 📸 **CAPTURA 7:** Secció de tarifes.
->
+><img width="1346" height="677" alt="image" src="https://github.com/user-attachments/assets/f3bb3433-a496-4158-9615-3887f3770704" />
+
 > 📸 **CAPTURA 8:** Seccions de notícies i descàrregues.
+> <img width="1144" height="571" alt="image" src="https://github.com/user-attachments/assets/57300db3-95b6-45a5-a07a-86390612bbf3" />
+
 
 ### 2.2 Disseny i experiència d'usuari
 
