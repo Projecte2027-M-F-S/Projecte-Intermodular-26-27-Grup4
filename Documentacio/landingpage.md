@@ -326,13 +326,18 @@ SET rol = 'admin'
 WHERE email = 'correu@exemple.com';
 ```
 
-> 📸 **CAPTURA 20:** Taula `perfils` amb un usuari amb rol `admin`.
->
-> 📸 **CAPTURA 21:** Taula `pressupostos` amb sol·licituds de prova.
+> Taula `perfils` amb un usuari amb rol `admin`.
+> 
+><img width="1090" height="215" alt="image" src="https://github.com/user-attachments/assets/419d25ee-d206-43d9-b517-a2d50850ecb0" />
+
+> Taula `pressupostos` amb sol·licituds de prova.
+> 
+> <img width="1090" height="250" alt="image" src="https://github.com/user-attachments/assets/650f8158-876d-4c80-bbbf-a2dfb2d9039e" />
+
 
 ### 4.5 Revisió pendent: coherència entre `script.js` i l'script SQL
 
-> ⚠️ Durant la redacció d'aquesta documentació s'han detectat **diferències de noms** entre el codi JavaScript i l'esquema SQL. Cal unificar-los perquè l'àrea privada funcioni correctament:
+> Durant la redacció d'aquesta documentació s'han detectat **diferències de noms** entre el codi JavaScript i l'esquema SQL. Cal unificar-los perquè l'àrea privada funcioni correctament:
 
 | Concepte | A `script.js` | A l'SQL |
 |---|---|---|
@@ -345,4 +350,3 @@ Hi ha dues opcions: adaptar el JavaScript als noms de l'SQL o bé renombrar les 
 
 ---
 
-*Documentació del projecte MFS — Auditoria de Ciberseguretat.*
