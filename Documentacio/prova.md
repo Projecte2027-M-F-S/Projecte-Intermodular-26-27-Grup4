@@ -2,38 +2,10 @@
 
 Documentació tècnica i manual d'usuari de l'aplicació **MFS s.l. · Security Audit & Recon Suite**, una interfície gràfica (Tkinter) que centralitza eines de reconeixement i auditoria de seguretat: Shodan, The Harvester, Nmap, SSH-Audit i Enum4linux.
 
-> ⚠️ **Avís legal.** Aquesta eina només s'ha d'utilitzar sobre sistemes propis o amb **autorització explícita per escrit**. L'escaneig o l'enumeració de sistemes aliens sense permís pot ser il·legal.
 
 ---
 
-## Com completar aquesta documentació
 
-Totes les captures ja estan referenciades al document amb la ruta `docs/img/NN-nom.png`. Només cal:
-
-1. Crear la carpeta `docs/img/` al costat d'aquest fitxer.
-2. Fer cada captura i desar-la amb **exactament** el nom de la taula següent.
-
-| # | Fitxer | Què hi ha de sortir |
-|---|--------|---------------------|
-| 1 | `01-vista-general.png` | Finestra completa de l'app en arrencar |
-| 2 | `02-capcalera-api-key.png` | Capçalera amb el camp de la API Key |
-| 3 | `03-shodan-host.png` | Pestanya *Consulta d'Host* amb un resultat |
-| 4 | `04-shodan-banner.png` | Un port seleccionat mostrant el banner |
-| 5 | `05-shodan-cerca.png` | Pestanya *Cerca de serveis* amb resultats |
-| 6 | `06-harvester-config.png` | Pantalla de The Harvester abans d'executar |
-| 7 | `07-harvester-sortida.png` | The Harvester amb sortida a la consola |
-| 8 | `08-nmap-config.png` | Pantalla de Nmap amb les opcions |
-| 9 | `09-nmap-sortida.png` | Nmap amb resultats a la consola |
-| 10 | `10-ssh-config.png` | Pantalla de SSH-Audit abans d'auditar |
-| 11 | `11-ssh-resultats.png` | Arbre de resultats de SSH-Audit |
-| 12 | `12-ssh-historial.png` | Finestra d'historial d'SSH |
-| 13 | `13-enum-config.png` | Pantalla d'Enum4linux amb les opcions |
-| 14 | `14-enum-resultats.png` | Pestanya *Resultats Estructurats* |
-| 15 | `15-enum-raw.png` | Pestanya *Sortida Completa (Raw)* |
-| 16 | `16-enum-historial.png` | Finestra d'historial d'Enum4linux |
-| 17 | `17-barra-estat.png` | Barra d'estat amb un missatge (verd o vermell) |
-
----
 
 ## Índex
 
