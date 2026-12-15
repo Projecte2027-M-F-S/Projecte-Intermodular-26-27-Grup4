@@ -89,16 +89,16 @@ Característiques transversals:
 | The Harvester | `theHarvester` (al venv o al `PATH`) |
 
 ### Instal·lació
-
+Primer ens baixem el zip de la pp 
 ```bash
-# Biblioteques Python
-pip install shodan pillow ssh-audit
-
-# The Harvester
-pip install git+https://github.com/laramies/theHarvester.git
-
 # Eines del sistema (Debian/Ubuntu)
 sudo apt install nmap enum4linux python3-tk
+
+unzip app.zip
+cd app/
+source venv/bin/activate
+python3 app.py
+
 ```
 
 > `pillow` és opcional: serveix per mostrar el logotip amb millor qualitat. Sense ell, l'app fa servir `tkinter.PhotoImage`.
