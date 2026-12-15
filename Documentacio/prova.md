@@ -89,7 +89,7 @@ Característiques transversals:
 | The Harvester | `theHarvester` (al venv o al `PATH`) |
 
 ### Instal·lació
-Primer ens baixem el zip de la pp 
+Primer ens baixem el zip de la app 
 ```bash
 # Eines del sistema (Debian/Ubuntu)
 sudo apt install nmap enum4linux python3-tk
