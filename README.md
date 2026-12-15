@@ -4,5 +4,5 @@
 ### [PDF Contracte de serveis](Documentacio/ContracteM.F.SMicrosoft.pdf)  
 ### [Documentacio landing page](Documentacio/landingpage.md)  
 ### [Landing page](https://projecte2027-m-f-s.github.io/Projecte-Intermodular-26-27-Grup4/Landingpage/landing_page.html)  
-### [Documentacio Script Python shodan i the harvester ](Documentacio/app_python.md)  
+### [Documentacio Script Python](Documentacio/app_python.md)  
 ### [Script Python shodan i the harvester ](https://drive.google.com/file/d/1blJncHaQEuW9ZJggS0JOouYB-NtDTn5M/view?usp=sharing)
